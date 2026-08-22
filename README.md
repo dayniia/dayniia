@@ -1,4 +1,4 @@
-# Hey, I'm Dina 👋🏽
+# Hey,I'm Dina 👋🏽
 I'm a Computer Science Student and aspiring software engineer who enjoys building things, solving problems, and figuring out how technology works under the hood.<br><br>I'm currently focused on full-stack development, and exploring AI/ML and LLMs. I enjoy working across the stack—from designing user experiences and building React interfaces to developing APIs, working with databases, and experimenting with AI-powered applications
 
 
